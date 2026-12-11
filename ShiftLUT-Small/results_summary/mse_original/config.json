@@ -1,0 +1,22 @@
+{
+  "state": "starting",
+  "phase": "setup",
+  "pid": 1226,
+  "started_utc": "2026-11-20T14:05:08.817852+00:00",
+  "updated_utc": "2026-11-20T14:05:08.817861+00:00",
+  "tag": "shiftlut_s_x2",
+  "physical_gpus": [
+    0,
+    1
+  ],
+  "iterations_per_stage": 200000,
+  "seed": 1234,
+  "train_frames": 13440,
+  "validation_frames_final": 1500,
+  "validation_frames_monitor": 100,
+  "global_batch_size": 32,
+  "scale": 2,
+  "stacks": 0,
+  "eas_epsilon": 0.5,
+  "world_size": 2
+}

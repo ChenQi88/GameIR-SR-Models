@@ -1,0 +1,96 @@
+{
+  "candidate_sha256": "a93c1f8de2634febbff5094887f49e6c582c263cef45937823f44fb024001207",
+  "checkpoint_sha256": "7e7885c40e4b85fe6d14c277029c625d93b1764b7c56cd933e3b364558eb55f5",
+  "combined_loss": 0.7921329811668223,
+  "draws": 164000,
+  "environment": {
+    "cuda": "12.8",
+    "cuda_visible_devices": "GPU-785bae36-4536-bc34-9840-d068c7104086,GPU-128e3728-09c4-6c86-89d2-a2ba50887f71",
+    "cudnn": 91002,
+    "gpus": [
+      {
+        "index": "0",
+        "memory_total_mib": "143771",
+        "memory_used_mib": "4603",
+        "name": "NVIDIA L20X",
+        "utilization_percent": "0",
+        "uuid": "GPU-785bae36-4536-bc34-9840-d068c7104086"
+      },
+      {
+        "index": "1",
+        "memory_total_mib": "143771",
+        "memory_used_mib": "4",
+        "name": "NVIDIA L20X",
+        "utilization_percent": "0",
+        "uuid": "GPU-128e3728-09c4-6c86-89d2-a2ba50887f71"
+      },
+      {
+        "index": "2",
+        "memory_total_mib": "143771",
+        "memory_used_mib": "0",
+        "name": "NVIDIA L20X",
+        "utilization_percent": "0",
+        "uuid": "GPU-bea8f16d-6a98-6c6d-c162-ab55896ea52e"
+      },
+      {
+        "index": "3",
+        "memory_total_mib": "143771",
+        "memory_used_mib": "0",
+        "name": "NVIDIA L20X",
+        "utilization_percent": "0",
+        "uuid": "GPU-ab46450f-31b2-5b8b-9409-4ffe3c118072"
+      }
+    ],
+    "tensor_dtype": "float32",
+    "tf32_cudnn": true,
+    "tf32_matmul": false,
+    "torch": "2.9.1+cu128"
+  },
+  "evaluation_disposition": "completed",
+  "fixture_not_scientific": false,
+  "foreign_processes_at_end": [],
+  "full_validation_count": 1500,
+  "gpu_max_ms": 39.8445762693882,
+  "gpu_mean_ms": 38.69540110147661,
+  "gpu_p95_ms": 38.76954068740209,
+  "input_representation": "rgb_depth_seg",
+  "lpips": 0.053255390436698996,
+  "lpips_backbone_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "lpips_calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "lpips_region": "full_rgb_frame",
+  "lpips_unavailable_reason": null,
+  "measurement_valid": true,
+  "objective_db": 2.02403808187255,
+  "objective_protocol": "rmse_lpips_75_25",
+  "power_mean_w": 286.7090055248619,
+  "power_sample_max_w": 360.55,
+  "power_scope": "whole_board_including_metrics_io_idle_and_other_workloads",
+  "psnr": 31.88793857914694,
+  "psnr_unavailable_reason": null,
+  "quality_protocol": "full_rgb_mean_of_frame_psnr_no_border_shave_clamped_prediction",
+  "rmse": 0.026359780203002992,
+  "schema": "qrisp.one-final-validation.v1",
+  "source_sha256": "aa7c608bb336da36e080559084d5fc9aca2af1535a75691ca54cf76f5799dbf9",
+  "ssim": 0.9074862579902013,
+  "timing_protocol": {
+    "input_shape": [
+      1,
+      3,
+      720,
+      960
+    ],
+    "p95_method": "nearest_rank",
+    "repeats_per_frame": 3,
+    "statistic": "mean_of_frame_means",
+    "tensor_dtype": "float32",
+    "tf32_cudnn": true,
+    "tf32_matmul": false,
+    "warmup_forwards": 5
+  },
+  "timing_valid": true,
+  "trained_from_scratch": true,
+  "training_disposition": "loss_plateau",
+  "training_objective": "rmse_lpips_75_25",
+  "updates": 41000,
+  "validation_calls": 1
+}

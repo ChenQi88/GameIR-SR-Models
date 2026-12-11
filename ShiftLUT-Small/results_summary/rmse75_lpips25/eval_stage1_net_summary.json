@@ -1,0 +1,22 @@
+{
+  "mode": "net",
+  "weights": "/public/chenqi/shiftlut/runs/shiftlut_s_x2_rmse75_lpips25/stage1/Model_200000.pth",
+  "lut_dir": null,
+  "frames": 1500,
+  "psnr_db": 30.545733159594466,
+  "y_psnr_db": 31.97064980061849,
+  "ssim": 0.8903524503685647,
+  "rmse_mean": 0.030642356531467803,
+  "lpips": 0.1349666750157873,
+  "gpu_mean_ms": 472.51022497564554,
+  "lpips_center256_alex": 0.1349666750157873,
+  "lpips_full_frame_alex": 0.08303805078317722,
+  "J": 0.9736540402446382,
+  "Q_db": 0.23190659349059572,
+  "gpu_forward_cuda_mean_ms": 472.42452134195963,
+  "gpu_p95_ms": 472.6391099393368,
+  "gpu_max_ms": 473.38440269231796,
+  "gpu_name": "NVIDIA L20X",
+  "protocol": "full-frame RGB clamp[0,1] PSNR mean (no shave); Y PSNR BT.601 uint8 shave=scale; SSIM gaussian11 RGB; lpips=alex center256 (legacy); lpips_full_frame_alex=full RGB; J=0.75*RMSE/0.03+0.25*LPIPS_full_alex/0.10; Q_db=-20*log10(J); GPU latency = synchronized single whole-frame forward incl. 4-rotation ensemble, 3 colour channels batched",
+  "elapsed_seconds": 509.1584555134177
+}

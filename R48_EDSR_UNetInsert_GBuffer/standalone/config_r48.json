@@ -1,0 +1,71 @@
+{
+  "candidate_id": "r48_s4_unet_insert_w32_b2_after11",
+  "representation": "rgb_depth_seg",
+  "model": {
+    "backbone": {
+      "family": "edsr",
+      "architecture_class": "cnn",
+      "scale": 2,
+      "width": 64,
+      "blocks": 22,
+      "res_scale": 0.25
+    },
+    "branches": [],
+    "inserts": [
+      {
+        "kind": "unet",
+        "after_block": 11,
+        "width": 32,
+        "blocks": 2
+      }
+    ]
+  },
+  "training": {
+    "seed": 17,
+    "optimizer": "adam",
+    "lr": 0.0005,
+    "betas": [0.9, 0.99],
+    "weight_decay": 0.0,
+    "grad_clip": 10.0,
+    "global_batch": 4,
+    "patch_size": 256,
+    "augment": false,
+    "loader_workers_per_rank": 2,
+    "loss": "rmse_lpips_75_25",
+    "convergence": {
+      "contract_version": "fixed-train-loss-plateau-v2",
+      "initial_updates": 38000,
+      "min_updates": 38000,
+      "max_updates": 48000,
+      "max_wall_seconds": 14400.0,
+      "window": 200,
+      "comparison_updates": 1000,
+      "patience": 2,
+      "relative_improvement": 0.01,
+      "max_relative_worsening": 0.01,
+      "lr_factor": 0.25,
+      "min_lr": 1e-300,
+      "stage_min_updates": 2000
+    }
+  },
+  "timing": {
+    "warmup_forwards": 5,
+    "repeats_per_frame": 3,
+    "statistic": "max_of_frame_means",
+    "gate_ms_l20x": 40.9
+  },
+  "expected_r48_l20x": {
+    "parameters": 1930595,
+    "updates": 41000,
+    "draws": 164000,
+    "psnr": 31.8879,
+    "ssim": 0.90749,
+    "lpips": 0.053255,
+    "rmse": 0.02636,
+    "combined_loss_J": 0.792133,
+    "objective_db_Q": 2.024038,
+    "gpu_mean_ms": 38.695,
+    "gpu_p95_ms": 38.77,
+    "gpu_max_ms": 39.845
+  }
+}
